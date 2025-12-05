@@ -1,0 +1,29 @@
+<div class="modal fade" id="registration" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="staticBackdropLabel">Регистрация</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+            <div class="mb-3">
+                <label for="login" class="form-label">Логин</label>
+                <input type="text" class="form-control" name="reg-login" id="reg-login" placeholder="Введите ваш логин" maxlength="50" required>
+            </div>
+            <div class="mb-3">
+                <label for="password" class="form-label">Пароль</label>
+                <input type="password" class="form-control" name="reg-password" id="reg-password" placeholder="Введите пароль" minlength="8" maxlength="50" autocomplete="off" required>
+            </div>
+            <div class="mb-3">
+                <label for="confirmPassword" class="form-label">Подтвердите пароль</label>
+                <input type="password" class="form-control" name="confirmPassword" id="confirmPassword" placeholder="Повторите пароль" minlength="8" maxlength="50" autocomplete="off" required>
+            </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Закрыть</button>
+        <button name="reg-submit" class="btn btn-primary" id="reg-submit" style="display: block;">Регистрация</button>
+        <span id="password-match-error" style="color: red; display: none;">Пароли не совпадают!</span>
+      </div>
+    </div>
+  </div>
+</div>
